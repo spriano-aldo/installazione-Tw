@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./dist/output.css" rel="stylesheet">
+  <title>Pagina Base</title>
+ </head>
+ <body >
+
+    <div class="overflow-x-auto">
+  <table class="min-w-full border border-gray-200 rounded-lg">
+    <thead class="bg-gray-100">
+      <tr>
+        <th class="px-4 py-2 text-left text-sm font-semibold text-gray-700">Nome</th>
+        <th class="px-4 py-2 text-left text-sm font-semibold text-gray-700">Email</th>
+        <th class="px-4 py-2 text-left text-sm font-semibold text-gray-700">Ruolo</th>
+      </tr>
+    </thead>
+    <tbody class="divide-y divide-gray-200">
+      <tr class="hover:bg-gray-50">
+        <td class="px-4 py-2 text-sm text-gray-800">Mario Rossi</td>
+        <td class="px-4 py-2 text-sm text-gray-800">mario@email.com</td>
+        <td class="px-4 py-2 text-sm text-gray-800">Admin</td>
+      </tr>
+      <tr class="hover:bg-gray-50">
+        <td class="px-4 py-2 text-sm text-gray-800">Luca Bianchi</td>
+        <td class="px-4 py-2 text-sm text-gray-800">luca@email.com</td>
+        <td class="px-4 py-2 text-sm text-gray-800">User</td>
+      </tr>
+    </tbody>
+  </table>
+
+<table class="border-collapse border border-gray-300">
+  <tr class="bg-gray-100">
+    <th class="border border-gray-300 px-4 py-2">ID</th>
+    <th class="border border-gray-300 px-4 py-2">Nome</th>
+  </tr>
+  <tr class="odd:bg-white even:bg-gray-50">
+    <td class="border border-gray-300 px-4 py-2">1</td>
+    <td class="border border-gray-300 px-4 py-2">Anna</td>
+  </tr>
+</table>
+
+<div class="overflow-x-auto">
+  <table class="min-w-full border border-gray-200 rounded-lg">
+    <thead class="bg-gray-100">
+      <tr>
+        <th class="px-4 py-2 text-left text-sm font-semibold">Nome</th>
+        <th class="px-4 py-2 text-left text-sm font-semibold">Email</th>
+        <th class="px-4 py-2 text-left text-sm font-semibold">Ruolo</th>
+        <th class="px-4 py-2 text-left text-sm font-semibold">Stato</th>
+      </tr>
+    </thead>
+    <tbody class="divide-y">
+      <tr class="hover:bg-gray-50">
+        <td class="px-4 py-2">Mario Rossi</td>
+        <td class="px-4 py-2">mario@email.com</td>
+        <td class="px-4 py-2">Admin</td>
+        <td class="px-4 py-2">
+          <span class="px-2 py-1 text-xs rounded bg-green-100 text-green-700">
+            Attivo
+          </span>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>
+<!-- Desktop -->
+<div class="hidden md:block md:max-w-6xl lg:max-w-10xl  mx-auto mt-20  ">
+  <table class="min-w-full border border-gray-200 ">
+    <thead class="bg-gray-200 text-zinc-800">
+      <tr >
+        <th class="px-4 py-2 text-left">Nome</th>
+        <th class="px-4 py-2 text-left">Email</th>
+        <th class="px-4 py-2 text-left">Ruolo</th>
+      </tr>
+    </thead>
+    <tbody class="divide-y">
+      <tr class="hover:bg-gray-100">
+        <td class="px-4 py-2">Mario Rossi</td>
+        <td class="px-4 py-2">mario@email.com</td>
+        <td class="px-4 py-2">Admin</td>
+      </tr>
+      <tr class="hover:bg-gray-50">
+        <td class="px-4 py-2">Gigi Bianchi</td>
+        <td class="px-4 py-2">gigi@email.com</td>
+        <td class="px-4 py-2">Admin</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- Mobile -->
+<div class="md:hidden space-y-4">
+  <div class="border rounded-lg p-4 shadow-sm">
+    <p><span class="font-semibold">Nome:</span> Mario Rossi</p>
+    <p><span class="font-semibold">Email:</span> mario@email.com</p>
+    <p><span class="font-semibold">Ruolo:</span> Admin</p>
+  </div>
+  <div class="border rounded-lg p-4 shadow-sm">
+    <p><span class="font-semibold">Nome:</span> Gigi Bianchi</p>
+    <p><span class="font-semibold">Email:</span> gigi@email.com</p>
+    <p><span class="font-semibold">Ruolo:</span> Admin</p>
+  </div>
+</div>
+
+
+
+</div>
+ </body>
+</html>

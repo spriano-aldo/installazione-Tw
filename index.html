@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./dist/output.css" rel="stylesheet">
+  <title>Pagina Base</title>
+  </head>
+
+
+
+   <body class="bg-white text-stone-800">
+
+    <!-- HEADER -->
+  </div>
+  <nav class="bg-yellow-200 shadow-md">
+  <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+    
+    <!-- LOGO -->
+    <h1 class="text-2xl font-bold">MySite</h1>
+
+    <!-- MENU -->
+    <ul class="hidden md:flex gap-8 text-grey-700 font-medium">
+      <li class="hover:text-blue-600 cursor-pointer">Home</li>
+      <li class="hover:text-blue-600 cursor-pointer">Servizi</li>
+      <li class="hover:text-blue-600 cursor-pointer">Contatti</li>
+    </ul>
+
+    <!-- HAMBURGER -->
+    <button id="toggleMenu" class="md:hidden">
+      <div class="space-y-1">
+        <span class="block w-6 h-0.5 bg-gray-700"></span>
+        <span class="block w-6 h-0.5 bg-gray-700"></span>
+        <span class="block w-6 h-0.5 bg-gray-700"></span>
+      </div>
+    </button>
+  </div>
+
+  <!-- MENU MOBILE -->
+  <div id="mobileMenu" class="hidden sm:hidden bg-white shadow-md">
+    <ul class="flex flex-col gap-4 px-6 py-4 text-gray-700 font-medium">
+      <li class="hover:text-blue-600 cursor-pointer">Home</li>
+      <li class="hover:text-blue-600 cursor-pointer">Servizi</li>
+      <li class="hover:text-blue-600 cursor-pointer">Contatti</li>
+    </ul>
+  </div>
+</nav>
+
+
+
+  <div class="container mx-auto px-7 py-3 text-center">
+    <h1 class="text-3xl font-bold m-3">Titolo della Pagina di prova</h1>
+    <p class="text-lg m-3 ">Inizia a scrivere con Tailwind!</p>
+    <button class="m-3
+     bg-blue-600 px-4 py-1
+     text-white hover:bg-blue-700  active:bg-blue-800
+     rounded-lg 
+      ">clicca</button>
+      <button class="btn btn-primary">cliccami</button>
+      <button class="btn btn-danger">cliccami</button>
+      <button class="btn btn-success">OK</button>
+      
+      
+
+<script>
+  const btn = document.getElementById("toggleMenu");
+  const menu = document.getElementById("mobileMenu");
+  btn.addEventListener("click", () => menu.classList.toggle("hidden"));
+</script>
+</body>
+</html>

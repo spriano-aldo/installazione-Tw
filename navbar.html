@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./dist/output.css" rel="stylesheet" />
+    <title>Pagina Base</title>
+  </head>
+  <body>
+    <nav class="bg-gray-900 text-white p-4">
+      <div class="relative max-w-7xl mx-auto">
+        <!-- checkbox -->
+        <input type="checkbox" id="menu" class="peer hidden md:hidden" />
+
+        <!-- header -->
+        <div class="flex justify-between items-center">
+          <span class="font-bold">Brand</span>
+
+          <!-- hamburger -->
+          <label for="menu" class="cursor-pointer md:hidden"> ☰ </label>
+
+          <!-- DESKTOP MENU -->
+          <ul class="hidden md:flex space-x-6">
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+          </ul>
+        </div>
+
+        <!-- MOBILE MENU -->
+        <ul
+          class="md:hidden grid grid-rows-[0fr] peer-checked:grid-rows-[1fr] transition-all duration-300 bg-gray-800 mt-2"
+        >
+          <div class="overflow-hidden">
+            <li class="p-2"><a href="#">Home</a></li>
+            <li class="p-2"><a href="#">About</a></li>
+            <li class="p-2"><a href="#">Contact</a></li>
+          </div>
+        </ul>
+      </div>
+    </nav>
+  </body>
+</html>
